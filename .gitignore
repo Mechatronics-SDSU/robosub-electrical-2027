@@ -1,0 +1,21 @@
+# STM32CubeIDE workspace files
+.metadata/
+RemoteSystemsTempFiles/
+
+# Build output
+Debug/
+Release/
+
+# Generated compiler artifacts
+*.o
+*.d
+*.elf
+*.map
+*.hex
+*.bin
+*.list
+*.su
+*.cyclo
+
+# STM32CubeIDE temporary files
+.settings/
