@@ -4129,26 +4129,26 @@ LOAD C:/ST/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.exte
  .debug_line    0x0000cb6e     0x3cc1 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_tim.o
  .debug_line    0x0001082f     0x1bc1 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_tim_ex.o
 
-.debug_str      0x00000000    0x8d11f
- .debug_str     0x00000000    0x8d11f ./Core/Src/dma_led.o
-                              0x89239 (size before relaxing)
- .debug_str     0x0008d11f    0x8911b ./Core/Src/i2c_protocol.o
- .debug_str     0x0008d11f    0x89a5d ./Core/Src/main.o
- .debug_str     0x0008d11f    0x895c9 ./Core/Src/stm32g0xx_hal_msp.o
- .debug_str     0x0008d11f    0x88d61 ./Core/Src/stm32g0xx_it.o
- .debug_str     0x0008d11f    0x88b2c ./Core/Src/system_stm32g0xx.o
- .debug_str     0x0008d11f       0x83 ./Core/Startup/startup_stm32g031k8tx.o
- .debug_str     0x0008d11f    0x89309 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal.o
- .debug_str     0x0008d11f    0x88fb6 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_cortex.o
- .debug_str     0x0008d11f    0x88fc6 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_dma.o
- .debug_str     0x0008d11f    0x88c61 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_gpio.o
- .debug_str     0x0008d11f    0x89ef8 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_i2c.o
- .debug_str     0x0008d11f    0x8916b ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_i2c_ex.o
- .debug_str     0x0008d11f    0x88fa5 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_pwr_ex.o
- .debug_str     0x0008d11f    0x89282 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_rcc.o
- .debug_str     0x0008d11f    0x88ebb ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_rcc_ex.o
- .debug_str     0x0008d11f    0x8a074 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_tim.o
- .debug_str     0x0008d11f    0x899fc ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_tim_ex.o
+.debug_str      0x00000000    0x8d159
+ .debug_str     0x00000000    0x8d159 ./Core/Src/dma_led.o
+                              0x89234 (size before relaxing)
+ .debug_str     0x0008d159    0x89116 ./Core/Src/i2c_protocol.o
+ .debug_str     0x0008d159    0x89a58 ./Core/Src/main.o
+ .debug_str     0x0008d159    0x895c9 ./Core/Src/stm32g0xx_hal_msp.o
+ .debug_str     0x0008d159    0x88d61 ./Core/Src/stm32g0xx_it.o
+ .debug_str     0x0008d159    0x88b2c ./Core/Src/system_stm32g0xx.o
+ .debug_str     0x0008d159       0x83 ./Core/Startup/startup_stm32g031k8tx.o
+ .debug_str     0x0008d159    0x89309 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal.o
+ .debug_str     0x0008d159    0x88fb6 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_cortex.o
+ .debug_str     0x0008d159    0x88fc6 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_dma.o
+ .debug_str     0x0008d159    0x88c61 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_gpio.o
+ .debug_str     0x0008d159    0x89ef8 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_i2c.o
+ .debug_str     0x0008d159    0x8916b ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_i2c_ex.o
+ .debug_str     0x0008d159    0x88fa5 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_pwr_ex.o
+ .debug_str     0x0008d159    0x89282 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_rcc.o
+ .debug_str     0x0008d159    0x88ebb ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_rcc_ex.o
+ .debug_str     0x0008d159    0x8a074 ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_tim.o
+ .debug_str     0x0008d159    0x899fc ./Drivers/STM32G0xx_HAL_Driver/Src/stm32g0xx_hal_tim_ex.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/dma_led.o

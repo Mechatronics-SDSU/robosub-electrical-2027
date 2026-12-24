@@ -60,8 +60,8 @@ all: main-build
 main-build: SLED\ MCU\ CONFIG.elf secondary-outputs
 
 # Tool invocations
-SLED\ MCU\ CONFIG.elf SLED\ MCU\ CONFIG.map: $(OBJS) $(USER_OBJS) C:\Users\david\Documents\sion-led\LED-Status-Module\docs\STM32G031K8TX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
-	arm-none-eabi-gcc -o "SLED MCU CONFIG.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m0plus -T"C:\Users\david\Documents\sion-led\LED-Status-Module\docs\STM32G031K8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="SLED MCU CONFIG.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+SLED\ MCU\ CONFIG.elf SLED\ MCU\ CONFIG.map: $(OBJS) $(USER_OBJS) C:\Users\david\Documents\sion-led\LED-Status-Module\STM32G031K8TX_FLASH.ld makefile objects.list $(OPTIONAL_TOOL_DEPS)
+	arm-none-eabi-gcc -o "SLED MCU CONFIG.elf" @"objects.list" $(USER_OBJS) $(LIBS) -mcpu=cortex-m0plus -T"C:\Users\david\Documents\sion-led\LED-Status-Module\STM32G031K8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="SLED MCU CONFIG.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
 	@echo 'Finished building target: $@'
 	@echo ' '
 
