@@ -1,0 +1,6 @@
+../Core/Src/dma_led.c:32:13:DMA_LED_EncodeColor	32	static
+../Core/Src/dma_led.c:72:6:DMA_LED_Init	16	static
+../Core/Src/dma_led.c:80:6:DMA_LED_SetColor	16	static
+../Core/Src/dma_led.c:86:6:DMA_LED_SetRGB	32	static
+../Core/Src/dma_led.c:98:6:DMA_LED_Show	8	static
+../Core/Src/dma_led.c:115:6:HAL_TIM_PWM_PulseFinishedCallback	16	static
